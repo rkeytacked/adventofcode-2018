@@ -5,7 +5,7 @@ const {log, readLines, toNumber, sum} = require("./common");
  * * DAY  01 * *
  * * * * * * * */
 
-const input = readLines('input.txt', toNumber);
+const input = readLines('../inputs/01.txt', toNumber);
 
 /* * * * * * * *
  * * Part #1 * *
