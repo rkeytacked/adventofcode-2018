@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-const {log, readLines, sum, split, unique} = require("./common");
+const {log, readLines} = require("./common");
 
 /* * * * * * * *
  * * DAY  02 * *
@@ -18,7 +18,7 @@ const hasThrees = labels.filter(label => Object.values(label).includes(3));
 
 log('solution #1:', hasTwos.length * hasThrees.length);
 
-log('\n-----------------------------------------------------------\n')
+log('\n-----------------------------------------------------------\n');
 
 /* * * * * * * *
  * * Part #2 * *

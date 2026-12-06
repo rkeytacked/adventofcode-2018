@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-const {log, sum, readCharArrays, toNumber, readLines, split, set} = require("./common");
+const {log, toNumber, readLines, split, set} = require("./common");
 
 /* * * * * * * *
  * * DAY  03 * *
@@ -21,7 +21,7 @@ function* findOverlaps() {
             const overlapXTo = Math.min(x + w, x2 + w2);
             const overlapYTo = Math.min(y + h, y2 + h2);
             if (overlapXTo > overlapXFrom && overlapYTo > overlapYFrom) {
-                yield [[id,id2], overlapXFrom, overlapYFrom, overlapXTo - overlapXFrom, overlapYTo - overlapYFrom];
+                yield [[id, id2], overlapXFrom, overlapYFrom, overlapXTo - overlapXFrom, overlapYTo - overlapYFrom];
             }
         }
     }
@@ -39,7 +39,7 @@ for (let [, x, y, w, h] of findOverlaps()) {
 
 log('solution #1:', doubleClaims.size);
 
-log('\n-----------------------------------------------------------\n')
+log('\n-----------------------------------------------------------\n');
 
 /* * * * * * * *
  * * Part #2 * *
